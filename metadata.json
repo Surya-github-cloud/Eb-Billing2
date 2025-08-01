@@ -1,0 +1,6 @@
+{
+  "description": "A multi-role dashboard for the Martex Private Electricity Billing (EB) Tracking and Management System. Features a login screen and dynamic views for different user roles like Super Admin, Admin, Billing, and Consumer, with data visualization and management features.",
+  "prompt": "",
+  "requestFramePermissions": [],
+  "name": "App"
+}
